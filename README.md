@@ -82,3 +82,16 @@ The goal of this project is to help job seekers understand how well their resume
 B.Tech Computer Science and Engineering (Artificial Intelligence) Student
 
 [GitHub](https://github.com/keesalampoojitha06) | [LinkedIn](https://www.linkedin.com/in/poojitha-k-68aa45417/)
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](home.png)
+
+### Resume Upload
+![Resume Upload](resume-upload.png)
+
+### Analysis Results
+![Analysis Results](analysis-result.png)
+
+### Match Report
+![Match Report](match-report.png)
